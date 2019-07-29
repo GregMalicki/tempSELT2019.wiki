@@ -6,6 +6,7 @@ To work on and submit your SELT homework, follow these steps:
   * Clone your repository
   * Make a branch to work on, make commits and pushes here
   * When finished with the assignment, create a pull request for your branch
+
 There will be a brief tutorial for each of these processes below.
 
-Committing and pushing to your branch as you are working will allow for more opportunity to get feedback before submitting, so commit early and commit often. Your final pull request for each homework will be what is graded.
+_Committing and pushing to your branch as you are working will allow for more opportunity to get feedback before submitting, so commit early and commit often. Your final pull request for each homework will be what is graded._
