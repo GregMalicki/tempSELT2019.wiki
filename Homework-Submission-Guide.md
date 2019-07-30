@@ -25,4 +25,8 @@ Creating a new branch locally can be useful, but in most cases you will want to 
 When making changes be sure to check your active branch using _**git branch**_ as any commits you make will affect only your active branch. 
 
 ### Pull Requests
-When all desired code for a branch is completed, it can be merged into the code base. GitHub provides a convenient interface for doing this through the creation of a pull request.
+When all desired code for a branch is completed, it can be merged into the code base. GitHub provides a convenient interface for doing this through the creation of a pull request. Navigate to your GitHub repository on your favorite browser and select the "Pull Requests" tab. From here you choose to create a new pull request using the button in the top right.
+
+This will take you to a page which allows you to compare branches using two drop down menus at the top of the page. The base branch which will be affected by your merge is on the left, and the branch you wish to merge in is on the right. In this example, we will be merging my-branch into master. This window also displays if any merge conflicts are present in the chosen merge, as well as a list of changes made at the bottom of the page. If everything looks good, hit the create pull request button to proceed. 
+
+The next window will allow you to add a comment detailing what you have done on your branch and how it should be reviewed. You may also leave comments on specific lines of code or files below. These features are very useful for communicating with your team when you begin your group project.
