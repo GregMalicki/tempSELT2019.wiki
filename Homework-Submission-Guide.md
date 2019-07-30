@@ -20,3 +20,9 @@ To begin working on a new branch, open the terminal of your choice and navigate 
 From here you can create a new branch that has a base of the current master branch. It will start off as an exact copy of the branch it was created from. To create a new local branch called my-branch enter the command _**git checkout -b my-branch**_. If you check your active branch again you should see that you are now on your new branch.
 
 ### Remote Branches
+Creating a new branch locally can be useful, but in most cases you will want to keep a remote copy of your work. To create a remote copy of my-branch, enter the command _**git push --set-upstream origin my-branch**_ this will create a remote copy of my-branch in your repository. After doing this, you may use commit and push changes to your branch. 
+
+When making changes be sure to check your active branch using _**git branch**_ as any commits you make will affect only your active branch. 
+
+### Pull Requests
+When all desired code for a branch is completed, it can be merged into the code base. GitHub provides a convenient interface for doing this through the creation of a pull request.
