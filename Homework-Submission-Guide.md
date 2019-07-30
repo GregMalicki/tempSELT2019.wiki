@@ -11,7 +11,7 @@ There is a tutorial on using branches below.
 
 _Committing and pushing to your branch as you are working will allow for more opportunity to get feedback before submitting, so commit early and commit often. Your final pull request for each homework will be what is graded._
 
-## Branches Tutorial
+## Branching Tutorial
 Branching is a way to keep your work on a project separated until it is ready to be reviewed and added to the code base. This helps to minimize merge conflicts and simplify review of new code.
 
 ### Creating a Branch
