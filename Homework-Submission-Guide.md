@@ -15,4 +15,4 @@ _Committing and pushing to your branch as you are working will allow for more op
 Branching is a way to keep your work on a project separated until it is ready to be reviewed and added to the code base. This helps to minimize merge conflicts and simplify review of new code.
 
 #### Creating a Branch
-To begin working on a new branch, open the terminal of your choice to interact with Git and navigate to your project head. From here, ensure you have the most up to date version of your project by performing a _git pull_
+To begin working on a new branch, open the terminal of your choice and navigate to your project head. Ensure you have the most up to date version of your project by entering the command _**git pull**_. Make sure you are on the branch you wish to be the head of your new branch. In many cases, this will be master. To check your active branch enter _**git branch**_. This will be the branch that is affected by all your changes and commits. To switch to the master branch enter _**git checkout master**_. 
