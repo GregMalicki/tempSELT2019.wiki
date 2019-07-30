@@ -10,3 +10,5 @@ To work on and submit your SELT homework, follow these steps:
 There will be a brief tutorial on using branches below.
 
 _Committing and pushing to your branch as you are working will allow for more opportunity to get feedback before submitting, so commit early and commit often. Your final pull request for each homework will be what is graded._
+
+### Branches in Git 
