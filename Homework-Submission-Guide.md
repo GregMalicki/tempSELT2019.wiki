@@ -35,3 +35,10 @@ This will take you to a page which allows you to compare branches using two drop
 The next window will allow you to add a comment detailing what you have done on your branch and how it should be reviewed. You may also leave comments on specific lines of code or files below. These features are very useful for communicating with your team when you begin your group project. A pull request can be reviewed and merged after its creation by selecting it from the list on the Pull Requests tab.
 
 ![](https://github.com/GregMalicki/tempSELT2019/blob/master/images/remote.PNG)
+
+### Managing Branches
+Having unnecessary branches build up can make code reviews, as well as local work more cumbersome. It can be helpful to delete branches after they have been safely merged or their content is no longer needed.
+
+To delete a local branch use _**git branch -d "BRANCH NAME"**_. This will not affect the remote branch. To delete a remote branch you can navigate to your repository's home page and click the "# branches" link in the tool bar. This will bring up a menu for managing your remote branches. 
+
+![The branches button is circled in green.](https://github.com/GregMalicki/tempSELT2019/blob/master/images/delete.PNG)
