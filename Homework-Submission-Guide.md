@@ -11,8 +11,8 @@ There will be a brief tutorial on using branches below.
 
 _Committing and pushing to your branch as you are working will allow for more opportunity to get feedback before submitting, so commit early and commit often. Your final pull request for each homework will be what is graded._
 
-### Branches in Git 
+### Branches Tutorial
 Branching is a way to keep your work on a project separated until it is ready to be reviewed and added to the code base. This helps to minimize merge conflicts and simplify review of new code.
 
-#### Creating a Fresh Branch
-To begin working on a new branch, open the terminal of your choice to interact with Git and navigate to your project head. From here, ensure you have the most up to date version of your project
+#### Creating a Branch
+To begin working on a new branch, open the terminal of your choice to interact with Git and navigate to your project head. From here, ensure you have the most up to date version of your project by performing a _git pull_
