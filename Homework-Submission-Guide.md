@@ -41,4 +41,4 @@ Having unnecessary branches build up can make code reviews, as well as local wor
 
 To delete a local branch use _**git branch -d "BRANCH NAME"**_. This will not affect the remote branch. To delete a remote branch you can navigate to your repository's home page and click the "# branches" link in the tool bar. This will bring up a menu for managing your remote branches. 
 
-![The branches button is circled in green.](https://github.com/GregMalicki/tempSELT2019/blob/master/images/delete.PNG)
+![](https://github.com/GregMalicki/tempSELT2019/blob/master/images/delete.PNG)
