@@ -37,8 +37,10 @@ The next window will allow you to add a comment detailing what you have done on 
 ![](https://github.com/GregMalicki/tempSELT2019/blob/master/images/remote.PNG)
 
 ### Managing Branches
-Having unnecessary branches build up can make code reviews, as well as local work more cumbersome. It can be helpful to delete branches after they have been safely merged or their content is no longer needed.
+Having unnecessary branches build up can make code reviews, as well as local work more cumbersome. It can be helpful to delete branches after they have been safely merged or their content is no longer needed. We are done with my-branch so let's delete it.
 
-To delete a local branch use _**git branch -d "BRANCH NAME"**_. This will not affect the remote branch. To delete a remote branch you can navigate to your repository's home page and click the "# branches" link in the tool bar. This will bring up a menu for managing your remote branches. 
+To delete a local branch use _**git branch -d my-branch**_. This will not affect the remote branch. To delete a remote branch use _**git push origin --delete my-branch**_.
+
+If you prefer GitHub also offers an interface for deleting remote branches. You can navigate to your repository's home page and click the "# branches" link in the tool bar. This will bring up a menu for managing your remote branches. 
 
 ![](https://github.com/GregMalicki/tempSELT2019/blob/master/images/delete.PNG)
